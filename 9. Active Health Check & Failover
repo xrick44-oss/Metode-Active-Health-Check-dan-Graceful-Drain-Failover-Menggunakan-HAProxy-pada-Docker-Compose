@@ -1,0 +1,17 @@
+1. Matikan web2
+
+Bash
+docker stop web2
+
+Tunggu ~4–5 detik lalu cek & screenshot:
+
+Di browser /stats: Active Health Check mendeteksi kegagalan dan mengubah status web2 menjadi DOWN.
+
+Di terminal, jalankan for i in {1..4}; do curl -s http://localhost:8080; echo ""; done -> layanan tetap berjalan normal (Failover) dan semua trafik masuk ke web1.
+
+2. Nyalakan kembali web2
+
+Bash
+docker start web2
+
+Tunggu beberapa detik hingga status web2 di dashboard /stats kembali menjadi UP.

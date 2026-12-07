@@ -1,0 +1,3 @@
+ls -la ~/haproxy-drain-lab
+
+Pastikan docker-compose.yml dan haproxy.cfg diawali tanda - (bukan d) dan ukurannya lebih dari 0 byte.

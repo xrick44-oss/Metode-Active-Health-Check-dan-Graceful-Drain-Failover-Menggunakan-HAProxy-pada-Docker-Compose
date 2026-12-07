@@ -1,0 +1,5 @@
+cd ~/haproxy-drain-lab
+docker compose up -d --force-recreate
+docker compose ps
+
+Pastikan web1, web2, dan haproxy semuanya berstatus Up (dengan port 8080 dan 8404 ter-publish pada haproxy).

@@ -1,2 +1,4 @@
 mkdir -p ~/haproxy-drain-lab
 cd ~/haproxy-drain-lab
+docker compose down --remove-orphans 2>/dev/null || true
+sudo rm -rf haproxy.cfg 2>/dev/null || rm -rf haproxy.cfg 2>/dev/null || true

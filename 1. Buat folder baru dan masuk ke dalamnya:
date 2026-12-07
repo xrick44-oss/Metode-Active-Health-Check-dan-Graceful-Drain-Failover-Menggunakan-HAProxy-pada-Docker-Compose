@@ -1,4 +1,2 @@
-Buat folder baru dan masuk ke dalamnya:
-
 mkdir -p ~/haproxy-drain-lab
 cd ~/haproxy-drain-lab

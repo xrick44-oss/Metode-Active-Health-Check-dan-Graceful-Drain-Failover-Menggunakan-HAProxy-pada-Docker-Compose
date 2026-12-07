@@ -1,0 +1,2 @@
+cd ~/haproxy-drain-lab
+docker compose down

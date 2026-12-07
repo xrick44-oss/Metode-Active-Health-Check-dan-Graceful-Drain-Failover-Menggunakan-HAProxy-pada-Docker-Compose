@@ -1,0 +1,11 @@
+1. Set web2 ke mode drain
+
+Bash
+docker exec haproxy sh -c 'echo "set server web_backends/web2 state drain" | socat stdio /tmp/haproxy.sock'
+
+Kembalikan web2 ke mode ready
+
+2. Kembalikan web2 ke mode ready
+
+Bash
+docker exec haproxy sh -c 'echo "set server web_backends/web2 state ready" | socat stdio /tmp/haproxy.sock'
